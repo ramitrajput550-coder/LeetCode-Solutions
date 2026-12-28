@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0128-longest-consecutive-sequence](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [1266-minimum-time-visiting-all-points](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/1266-minimum-time-visiting-all-points) |
@@ -36,4 +37,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0018-4sum) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/ramitrajput550-coder/LeetCode-Solutions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
